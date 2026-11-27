@@ -1,0 +1,46 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "JavaFX: Build",
+			"type": "shell",
+			"command": "mvn test",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "JavaFX: Run Programmatic Hello",
+			"type": "shell",
+			"command": "mvn javafx:run",
+			"problemMatcher": []
+		},
+		{
+			"label": "JavaFX: Run Layout Demo",
+			"type": "shell",
+			"command": "mvn -DmainClass=edu.wk6.LayoutDemo javafx:run",
+			"problemMatcher": []
+		},
+		{
+			"label": "JavaFX: Run FXML Login",
+			"type": "shell",
+			"command": "mvn -DmainClass=edu.wk6.FXMLApp javafx:run",
+			"problemMatcher": []
+		},
+		{
+			"label": "JavaFX: Run Dashboard",
+			"type": "shell",
+			"command": "mvn -DmainClass=edu.wk6.DashboardApp javafx:run",
+			"problemMatcher": []
+		},
+		{
+			"label": "JavaFX Build",
+			"type": "shell",
+			"command": "mvn test",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.university.MainController">
+    <top>
+        <VBox style="-fx-background-color: #263238; -fx-padding: 14;">
+            <Label text="University Management System"
+                   style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;" />
+        </VBox>
+    </top>
+    <center>
+        <StackPane fx:id="contentArea">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+        </StackPane>
+    </center>
+</BorderPane>

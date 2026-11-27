@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.university.StudentController"
+      spacing="12">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <Label text="Student Registration"
+           style="-fx-font-size: 16; -fx-font-weight: bold;" />
+
+    <GridPane hgap="10" vgap="8">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="130"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Registration Number:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="registrationNumberField" promptText="e.g. STU2026001"
+                   GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="First Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="firstNameField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Last Name:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="lastNameField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Program:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="programComboBox" prefWidth="220"
+                  GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button fx:id="saveButton" text="Save Student" onAction="#saveStudent"/>
+        <Button fx:id="refreshButton" text="Refresh" onAction="#loadStudents"/>
+        <Label fx:id="statusLabel" text="Ready"/>
+    </HBox>
+
+    <TableView fx:id="studentTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="studentIdColumn" text="ID" prefWidth="70"/>
+            <TableColumn fx:id="registrationNumberColumn" text="Registration Number" prefWidth="150"/>
+            <TableColumn fx:id="firstNameColumn" text="First Name" prefWidth="130"/>
+            <TableColumn fx:id="lastNameColumn" text="Last Name" prefWidth="130"/>
+            <TableColumn fx:id="emailColumn" text="Email" prefWidth="220"/>
+            <TableColumn fx:id="programIdColumn" text="Program ID" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>

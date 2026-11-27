@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "JavaFX: Hello",
+            "request": "launch",
+            "mainClass": "edu.wk6.Main",
+            "projectName": "modern-javafx"
+        },
+        {
+            "type": "java",
+            "name": "JavaFX: Layout Demo",
+            "request": "launch",
+            "mainClass": "edu.wk6.LayoutDemo",
+            "projectName": "modern-javafx"
+        },
+        {
+            "type": "java",
+            "name": "JavaFX: FXML Login",
+            "request": "launch",
+            "mainClass": "edu.wk6.FXMLApp",
+            "projectName": "modern-javafx"
+        },
+        {
+            "type": "java",
+            "name": "JavaFX: Dashboard",
+            "request": "launch",
+            "mainClass": "edu.wk6.DashboardApp",
+            "projectName": "modern-javafx"
+        }
+    ]
+}
